@@ -98,6 +98,7 @@ Mandarin and Cantonese lessons sections should be focused around getting a perso
 - [HSK Check](http://www.wumaocorp.com/hskcheck/)
 - [Sample Test Papers](http://www.chinesetest.cn/godownload.do)
 - [Conversion](http://www.chinaeducenter.com/en/hsk/hsktestscore.php) - Old HSK to New HSK
+- [HSKBase](https://hskbase.com/tests/sample-papers/) \[HSK\]\[Practice Tests\] - 11 free HSK 3.0 written and speaking samples and 6 free HSK 2.0 practice papers with original exam audio, plus 9 free no-login browser study tools (text HSK level checker, HSK 2.0 vs 3.0 vocabulary comparator, Anki word extractor, and stroke-order practice for 9,500+ characters). Freemium (optional Pro plans for extra mock papers and PDFs).
 
 # Character/Word Lists
 - [Memrise](https://www.memrise.com/) \[SRS\] - Teaches through exercise. Pay option.
